@@ -21,7 +21,7 @@ $ cat now.txt
 - [TranscriBot](https://github.com/Velcorn/TranscriBot) · transcribes voice messages with Whisper
 
 <p align="center">
-  <img alt="Most used languages" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/metrics.languages.svg">
+  <img width="100%" alt="Most used languages" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/metrics.languages.svg">
 </p>
 
 <p align="center">
