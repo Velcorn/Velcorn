@@ -13,15 +13,43 @@ jobs:
         run: |
           colors=(8957e5 f78166 3fb950 58a6ff d29922 db61a2 39c5cf ff7b72)
           echo "c=${colors[RANDOM % ${#colors[@]}]}" >> "$GITHUB_OUTPUT"
-      - uses: Platane/snk@v3
+      # Platane/snk, pinned; patched so the neighbour order (the solver's tie-break) is shuffled each run
+      - uses: actions/checkout@v4
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg?color_snake=%23${{ steps.pick.outputs.c }}
-            dist/snake-dark.svg?palette=github-dark&color_snake=%23${{ steps.pick.outputs.c }}
+          repository: Platane/snk
+          ref: a041d6c27ba561a39f5be9c26a784812765e434b
+          path: snk
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.3.12
+      - name: Build snk with random route
+        working-directory: snk
+        run: |
+          python3 - <<'PY'
+          p = "packages/types/point.ts"
+          s = open(p).read()
+          old = "] as const;"
+          assert s.count(old) >= 1
+          s = s.replace(old, "].sort(() => Math.random() - 0.5) as any;", 1)
+          open(p, "w").write(s)
+          PY
+          grep -n "Math.random" packages/types/point.ts
+          bun install --frozen-lockfile
+          bun run build:action
+      - name: Generate snake
+        env:
+          INPUT_GITHUB_USER_NAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_OUTPUTS: |
+            dist/snake.svg?color_snake=#${{ steps.pick.outputs.c }}
+            dist/snake-dark.svg?palette=github-dark&color_snake=#${{ steps.pick.outputs.c }}
+        run: |
+          bun snk/packages/action/dist/index.js
+          test -s dist/snake.svg && test -s dist/snake-dark.svg
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
+          keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
