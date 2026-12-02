@@ -20,6 +20,10 @@ $ cat now.txt
 - [AdventOfCode](https://github.com/Velcorn/AdventOfCode) · my solutions for 2015 and 2024–2026
 - [TranscriBot](https://github.com/Velcorn/TranscriBot) · transcribes voice messages with Whisper
 
+<p align="center">
+  <img alt="Most used languages" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/metrics.languages.svg">
+</p>
+
 <img width="100%" alt="Contributions calendar" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/metrics.calendar.svg">
 
 <p align="center">
