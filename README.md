@@ -24,10 +24,12 @@ $ cat now.txt
   <img alt="Most used languages" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/metrics.languages.svg">
 </p>
 
-<img width="100%" alt="Contributions calendar" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/metrics.calendar.svg">
-
 <p align="center">
   <img alt="Streak" src="https://streak-stats.demolab.com?user=Velcorn&hide_border=true&theme=transparent">
+</p>
+
+<p align="center">
+  <img alt="GitHub stats" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/metrics.stats.svg">
 </p>
 
 <picture>

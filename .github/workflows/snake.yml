@@ -8,12 +8,17 @@ jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
+      - name: Pick a random snake colour
+        id: pick
+        run: |
+          colors=(8957e5 f78166 3fb950 58a6ff d29922 db61a2 39c5cf ff7b72)
+          echo "c=${colors[RANDOM % ${#colors[@]}]}" >> "$GITHUB_OUTPUT"
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake.svg?color_snake=%23${{ steps.pick.outputs.c }}
+            dist/snake-dark.svg?palette=github-dark&color_snake=%23${{ steps.pick.outputs.c }}
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
