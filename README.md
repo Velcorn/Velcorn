@@ -20,14 +20,11 @@ $ cat now.txt
 - [AdventOfCode](https://github.com/Velcorn/AdventOfCode) · my solutions for 2015 and 2024–2026
 - [TranscriBot](https://github.com/Velcorn/TranscriBot) · transcribes voice messages with Whisper
 
-<p>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Velcorn&layout=donut&langs_count=6&hide_border=true&theme=transparent">
-  <img width="49%" src="https://streak-stats.demolab.com?user=Velcorn&hide_border=true&theme=transparent">
+<img width="100%" alt="Contributions calendar" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/metrics.calendar.svg">
+
+<p align="center">
+  <img alt="Streak" src="https://streak-stats.demolab.com?user=Velcorn&hide_border=true&theme=transparent">
 </p>
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Velcorn&show_icons=true&hide_border=true&theme=transparent)
-
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=Velcorn&hide_border=true&area=true&theme=github-compact)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Velcorn/Velcorn/output/snake-dark.svg">
