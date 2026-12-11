@@ -15,6 +15,7 @@ $ cat now.txt
 ```
 
 ### Projects
+- [Vextera](https://github.com/Velcorn/Vextera) · my fork of the Extera Matrix client for Android and Linux
 - [Noxio](https://github.com/Velcorn/Noxio) · Kotlin · my fork of the Auxio music player for Android
 - [Chat-RPG-Stats](https://github.com/Velcorn/Chat-RPG-Stats) · rankings and history for a Twitch chat RPG ([live page](https://velcorn.github.io/Chat-RPG-Stats/))
 - [AdventOfCode](https://github.com/Velcorn/AdventOfCode) · my solutions for 2015 and 2024–2026
