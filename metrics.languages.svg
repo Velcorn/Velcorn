@@ -21,8 +21,8 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="442.76621740017526" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="442.76621740017526" y="0" width="17.233782599824774" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="442.9731447489494" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="442.9731447489494" y="0" width="17.02685525105059" height="8" fill="#00ADD8"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -34,7 +34,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>96.25%</div>
+                                <div>96.3%</div>
                             </small>
                         </div>
                     </section>
@@ -47,7 +47,7 @@
                                 Go
                             </div>
                             <small>
-                                <div>3.75%</div>
+                                <div>3.7%</div>
                             </small>
                         </div>
                     </section>
