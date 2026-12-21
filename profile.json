@@ -1,0 +1,28 @@
+{
+  "user": "Velcorn",
+  "now_count": 3,
+  "repos": [
+    {
+      "name": "Vextera",
+      "desc": "my fork of the Extera Matrix client for Android and Linux"
+    },
+    {
+      "name": "Noxio",
+      "desc": "my fork of the Auxio music player for Android"
+    },
+    {
+      "name": "Chat-RPG-Stats",
+      "desc": "rankings and history for a Twitch chat RPG",
+      "extra": " ([live page](https://velcorn.github.io/Chat-RPG-Stats/))",
+      "note": "wrapping up Season 1"
+    },
+    {
+      "name": "TranscriBot",
+      "desc": "transcribes voice messages with Whisper"
+    },
+    {
+      "name": "AdventOfCode",
+      "desc": "my solutions for 2015 and 2024–2026"
+    }
+  ]
+}
