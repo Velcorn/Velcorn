@@ -10,9 +10,9 @@ I mostly write small tools for things I use myself.
 <!-- now:start -->
 ```console
 $ cat now.txt
-- Vextera: released v2026.12.26.1 (2026-12-26)
+- Vextera: released v2026.12.26.2 (2026-12-26)
 - Chat-RPG-Stats: wrapping up Season 1, 51 commits this month
-- Noxio: released 1.41.0 (2026-12-26)
+- Noxio: released 1.42.0 (2026-12-26)
 ```
 <!-- now:end -->
 
