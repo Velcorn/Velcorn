@@ -10,9 +10,9 @@ I mostly write small tools for things I use myself.
 <!-- now:start -->
 ```console
 $ cat now.txt
-- Vextera: released v2026.12.26.2 (2026-12-26)
+- Vextera: released v2026.12.26.4 (2026-12-26)
 - Chat-RPG-Stats: wrapping up Season 1, 51 commits this month
-- Noxio: released 1.42.0 (2026-12-26)
+- Noxio: released 1.43.0 (2026-12-26)
 ```
 <!-- now:end -->
 
@@ -21,8 +21,8 @@ $ cat now.txt
 - [Vextera](https://github.com/Velcorn/Vextera) ![](https://img.shields.io/github/v/release/Velcorn/Vextera?label=&color=6e40c9&style=flat-square) · Dart · my fork of the Extera Matrix client for Android and Linux
 - [Chat-RPG-Stats](https://github.com/Velcorn/Chat-RPG-Stats) · HTML · rankings and history for a Twitch chat RPG ([live page](https://velcorn.github.io/Chat-RPG-Stats/))
 - [Noxio](https://github.com/Velcorn/Noxio) ![](https://img.shields.io/github/v/release/Velcorn/Noxio?label=&color=6e40c9&style=flat-square) · Kotlin · my fork of the Auxio music player for Android
-- [TranscriBot](https://github.com/Velcorn/TranscriBot) · Python · transcribes voice messages with Whisper
 - [AdventOfCode](https://github.com/Velcorn/AdventOfCode) · Python · my solutions for 2015 and 2024–2026
+- [TranscriBot](https://github.com/Velcorn/TranscriBot) · Python · transcribes voice messages with Whisper
 <!-- projects:end -->
 
 <p align="center">
