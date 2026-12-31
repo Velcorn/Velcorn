@@ -26,7 +26,7 @@ $ cat now.txt
 <!-- projects:end -->
 
 <p align="center">
-  <img width="100%" alt="Most used languages" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/metrics.languages.svg">
+  <img width="100%" alt="Most used languages" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/metrics.languages.svg?v=dracula-20261231">
 </p>
 
 <p align="center">
@@ -34,10 +34,10 @@ $ cat now.txt
 </p>
 
 <p align="center">
-  <img alt="GitHub stats" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/metrics.stats.svg">
+  <img alt="GitHub stats" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/metrics.stats.svg?v=dracula-20261231">
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Velcorn/Velcorn/output/snake-dark.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Velcorn/Velcorn/output/snake-dark.svg?v=dracula-20261231">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Velcorn/Velcorn/output/snake.svg?v=dracula-20261231">
 </picture>
