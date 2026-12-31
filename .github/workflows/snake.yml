@@ -8,11 +8,6 @@ jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
-      - name: Pick a random snake colour
-        id: pick
-        run: |
-          colors=(8957e5 f78166 3fb950 58a6ff d29922 db61a2 39c5cf ff7b72)
-          echo "c=${colors[RANDOM % ${#colors[@]}]}" >> "$GITHUB_OUTPUT"
       # Platane/snk, pinned; patched so the neighbour order (the solver's tie-break) is shuffled each run
       - uses: actions/checkout@v4
         with:
@@ -41,8 +36,8 @@ jobs:
           INPUT_GITHUB_USER_NAME: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           INPUT_OUTPUTS: |
-            dist/snake.svg?color_snake=#${{ steps.pick.outputs.c }}
-            dist/snake-dark.svg?palette=github-dark&color_snake=#${{ steps.pick.outputs.c }}
+            dist/snake.svg?color_snake=#ff79c6&color_dots=#f8f8f2,#e7d9fa,#bd93f9,#8e69c6,#6272a4
+            dist/snake-dark.svg?palette=github-dark&color_snake=#ff79c6&color_dots=#282a36,#44475a,#6272a4,#bd93f9,#8be9fd
         run: |
           bun snk/packages/action/dist/index.js
           test -s dist/snake.svg && test -s dist/snake-dark.svg

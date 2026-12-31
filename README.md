@@ -2,10 +2,10 @@
 
 I mostly write small tools for things I use myself.
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-282A36?logo=python&logoColor=F1FA8C)
+![Kotlin](https://img.shields.io/badge/Kotlin-282A36?logo=kotlin&logoColor=BD93F9)
+![HTML](https://img.shields.io/badge/HTML-282A36?logo=html5&logoColor=FFB86C)
+![Go](https://img.shields.io/badge/Go-282A36?logo=go&logoColor=8BE9FD)
 
 <!-- now:start -->
 ```console
@@ -18,9 +18,9 @@ $ cat now.txt
 
 ### Projects
 <!-- projects:start -->
-- [Vextera](https://github.com/Velcorn/Vextera) ![](https://img.shields.io/github/v/release/Velcorn/Vextera?label=&color=6e40c9&style=flat-square) · Dart · my fork of the Extera Matrix client for Android and Linux
+- [Vextera](https://github.com/Velcorn/Vextera) ![](https://img.shields.io/github/v/release/Velcorn/Vextera?label=&color=bd93f9&style=flat-square) · Dart · my fork of the Extera Matrix client for Android and Linux
 - [Chat-RPG-Stats](https://github.com/Velcorn/Chat-RPG-Stats) · HTML · rankings and history for a Twitch chat RPG ([live page](https://velcorn.github.io/Chat-RPG-Stats/))
-- [Noxio](https://github.com/Velcorn/Noxio) ![](https://img.shields.io/github/v/release/Velcorn/Noxio?label=&color=6e40c9&style=flat-square) · Kotlin · my fork of the Auxio music player for Android
+- [Noxio](https://github.com/Velcorn/Noxio) ![](https://img.shields.io/github/v/release/Velcorn/Noxio?label=&color=bd93f9&style=flat-square) · Kotlin · my fork of the Auxio music player for Android
 - [AdventOfCode](https://github.com/Velcorn/AdventOfCode) · Python · my solutions for 2015 and 2024–2026
 - [TranscriBot](https://github.com/Velcorn/TranscriBot) · Python · transcribes voice messages with Whisper
 <!-- projects:end -->
@@ -30,7 +30,7 @@ $ cat now.txt
 </p>
 
 <p align="center">
-  <img alt="Streak" src="https://streak-stats.demolab.com?user=Velcorn&hide_border=true&theme=transparent">
+  <img alt="Streak" src="https://streak-stats.demolab.com?user=Velcorn&hide_border=true&theme=dracula">
 </p>
 
 <p align="center">

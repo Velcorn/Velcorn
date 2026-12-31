@@ -45,7 +45,7 @@ def project_line(user, repo):
     line = f"- [{name}](https://github.com/{path})"
     if repo["latestRelease"]:
         line += (f" ![](https://img.shields.io/github/v/release/{path}"
-                 "?label=&color=6e40c9&style=flat-square)")
+                 "?label=&color=bd93f9&style=flat-square)")
     if repo["primaryLanguage"]:
         line += " · " + repo["primaryLanguage"]["name"]
     return line + " · " + repo["desc"] + repo.get("extra", "")
