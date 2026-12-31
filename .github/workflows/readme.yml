@@ -23,10 +23,10 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       - name: Publish changes
         run: |
-          if ! git diff --quiet -- README.md; then
+          git add README.md assets/dracula-now.svg
+          if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add README.md
             git commit -m "README: refresh projects"
             git push
           fi

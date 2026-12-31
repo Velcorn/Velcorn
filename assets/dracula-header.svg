@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="144" viewBox="0 0 720 144" role="img" aria-labelledby="title description">
+  <title id="title">Hi, I'm Velcorn</title>
+  <desc id="description">I mostly write small tools for things I use myself.</desc>
+  <rect x="1" y="1" width="718" height="142" rx="14" fill="#282A36" stroke="#44475A" stroke-width="2"/>
+  <rect x="20" y="22" width="5" height="100" rx="2.5" fill="#BD93F9"/>
+  <circle cx="650" cy="27" r="5" fill="#FF79C6"/>
+  <circle cx="667" cy="27" r="5" fill="#F1FA8C"/>
+  <circle cx="684" cy="27" r="5" fill="#50FA7B"/>
+  <text x="44" y="65" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="37" font-weight="700" fill="#F8F8F2"><tspan fill="#50FA7B">&gt;</tspan> Hi, I'm <tspan fill="#BD93F9">Velcorn</tspan></text>
+  <text x="44" y="104" fill="#F8F8F2" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21">I mostly write small tools for things I use myself.</text>
+</svg>

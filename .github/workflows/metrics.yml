@@ -2,6 +2,10 @@ name: metrics
 on:
   schedule: [{cron: "30 4 * * *"}]
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/metrics.yml
 permissions:
   contents: write
 jobs:
@@ -14,11 +18,12 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           user: Velcorn
           extras_css: |
-            svg:root{background:#282a36;color:#f8f8f2;border-radius:8px} h2,h3{color:#bd93f9} .field svg{fill:#8be9fd} h2 svg,h3 svg{color:#bd93f9;fill:currentColor} .field.language.details small{color:#f8f8f2}
+            svg:root{background-color:#282a36;color:#f8f8f2;border-radius:10px} .items-wrapper{color:#f8f8f2} h2,h3{color:#bd93f9;font-weight:600} .field svg{fill:#8be9fd} h2 svg,h3 svg{color:#bd93f9;fill:currentColor} .field.language.details small{color:#f8f8f2} :root{--color-calendar-graph-day-bg:#282a36;--color-calendar-graph-day-L1-bg:#44475a;--color-calendar-graph-day-L2-bg:#6272a4;--color-calendar-graph-day-L3-bg:#bd93f9;--color-calendar-graph-day-L4-bg:#8be9fd}
           committer_branch: output
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           base: ""
           plugin_languages: yes
+          plugin_languages_colors: 'python:#bd93f9, javascript:#f1fa8c, go:#8be9fd, kotlin:#ff79c6, dart:#50fa7b, typescript:#6272a4, html:#ffb86c, rust:#ff5555, shell:#50fa7b, css:#ff79c6'
           plugin_languages_ignored: html, css, jupyter notebook
           plugin_languages_sections: most-used
           plugin_languages_details: percentage
@@ -35,7 +40,7 @@ jobs:
           committer_token: ${{ secrets.GITHUB_TOKEN }}
           user: Velcorn
           extras_css: |
-            svg:root{background:#282a36;color:#f8f8f2;border-radius:8px} h2,h3{color:#bd93f9} .field svg{fill:#8be9fd} h2 svg,h3 svg{color:#bd93f9;fill:currentColor} .field.language.details small{color:#f8f8f2}
+            svg:root{background-color:#282a36;color:#f8f8f2;border-radius:10px} .items-wrapper{color:#f8f8f2} h2,h3{color:#bd93f9;font-weight:600} .field svg{fill:#8be9fd} h2 svg,h3 svg{color:#bd93f9;fill:currentColor} .field.language.details small{color:#f8f8f2} :root{--color-calendar-graph-day-bg:#282a36;--color-calendar-graph-day-L1-bg:#44475a;--color-calendar-graph-day-L2-bg:#6272a4;--color-calendar-graph-day-L3-bg:#bd93f9;--color-calendar-graph-day-L4-bg:#8be9fd}
           committer_branch: output
           base: activity, community, repositories
           config_timezone: Europe/Berlin
