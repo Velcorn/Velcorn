@@ -6,7 +6,7 @@
 ![Go](https://img.shields.io/badge/Go-282A36?logo=go&logoColor=8BE9FD&style=flat-square)
 
 <!-- now:start -->
-<img width="100%" alt="Currently working on: - Vextera: released v2027.1.1.2 (2027-01-01); - Chat-RPG-Stats: wrapping up Season 1, 47 commits this month; - Noxio: released 1.43.0 (2026-12-26)" src="https://raw.githubusercontent.com/Velcorn/Velcorn/main/assets/dracula-now.svg?v=26051ad91e30">
+<img width="100%" alt="Currently working on: - Vextera: released v2027.1.2 (2027-01-02); - Chat-RPG-Stats: wrapping up Season 1, 47 commits this month; - Noxio: released 1.43.0 (2026-12-26)" src="https://raw.githubusercontent.com/Velcorn/Velcorn/main/assets/dracula-now.svg?v=c948567665e6">
 <!-- now:end -->
 
 ### Projects
